@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-11-29T15:47:25Z",
+    "updated": "2026-11-30T19:38:18Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Labour must go further in tackling child poverty, UK voters say",
-      "date": "29 Nov 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Welcome to the liaison committee, home to Andy Burnham\u2019s cosy AI apocalypse | John Crace",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "date": "29 Nov 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
+      "headline": "The Guardian view on school reforms: Lucy Powell\u2019s plans deserve praise and challenge | Editorial",
+      "date": "30 Nov 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-school-reforms-lucy-powells-plans-deserve-praise-and-challenge"
     },
     {
       "id": "3",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Oracy added to year 6 tests in changes to national curriculum in England",
-      "date": "29 Nov 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/education/2026/nov/29/oracy-year-6-tests-national-curriculum-school-england"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "date": "30 Nov 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
-      "tag": "Election",
-      "tag_class": "tc-c",
-      "headline": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
-      "date": "29 Nov 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
+      "date": "30 Nov 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "date": "29 Nov 2026",
+      "headline": "New curriculum will prepare 'children for the future', minister tells MPs",
+      "date": "30 Nov 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-      "date": "29 Nov 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing \u2013 as it happened",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank"
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
     },
     {
       "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Labour consider charging licence fee to Netflix viewers, reports say \u2013 as it happened",
-      "date": "29 Nov 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "How well can Andy Burnham handle a 90-minute grilling from MPs? \u2013 podcast",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates"
+      "url": "https://www.theguardian.com/politics/audio/2026/nov/30/podcast-andy-burnham-grilling-mps"
     },
     {
       "id": "8",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Thanks to this 15-year-old autistic boy, the government\u2019s Send plans will now receive the scrutiny they deserve | John Harris",
-      "date": "29 Nov 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Rosebank will only earn pocket money for the UK. Burnham must ask himself: is it really worth the backlash? | Polly Toynbee",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/15-year-old-autistic-boy-government-send-plans-scrutiny-tee-jay-chetwynd"
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/rosebank-andy-burnham-backlash"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "date": "29 Nov 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
     },
     {
       "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Channel 4\u2019s decision to platform Huw Edwards \u2018disappointing\u2019, Lucy Powell says",
-      "date": "29 Nov 2026",
+      "headline": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
+      "date": "30 Nov 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell"
+      "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education"
     }
   ]
 }
