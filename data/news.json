@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-11-30T19:38:18Z",
+    "updated": "2026-12-02T03:20:49Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Welcome to the liaison committee, home to Andy Burnham\u2019s cosy AI apocalypse | John Crace",
-      "date": "30 Nov 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
+      "date": "1 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse"
+      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The Guardian view on school reforms: Lucy Powell\u2019s plans deserve praise and challenge | Editorial",
-      "date": "30 Nov 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-school-reforms-lucy-powells-plans-deserve-praise-and-challenge"
+      "headline": "Ministers consider tougher rules to remove eating disorder posts",
+      "date": "1 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-      "date": "30 Nov 2026",
+      "tag": "Gaza",
+      "tag_class": "tc-f",
+      "headline": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
+      "date": "1 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
-      "date": "30 Nov 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss"
+      "headline": "It\u2019s time for Burnham to choose his poison at Thames Water | Nils Pratley",
+      "date": "1 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "New curriculum will prepare 'children for the future', minister tells MPs",
-      "date": "30 Nov 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+      "headline": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 as it happened",
+      "date": "1 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
     },
     {
       "id": "6",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing \u2013 as it happened",
-      "date": "30 Nov 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Honest Bob Jenrick finally gets to the truth: \u2018Don\u2019t trust politicians\u2019",
+      "date": "1 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
+      "url": "https://www.theguardian.com/politics/2026/dec/01/honest-bob-jenrick-finally-gets-to-the-truth-dont-trust-politicians"
     },
     {
       "id": "7",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "How well can Andy Burnham handle a 90-minute grilling from MPs? \u2013 podcast",
-      "date": "30 Nov 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "An opposition that prefers Elon Musk to the BBC has lost touch with the real Britain | Rafael Behr",
+      "date": "1 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/audio/2026/nov/30/podcast-andy-burnham-grilling-mps"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/bbc-elon-musk-x-reform-conservatives-labour-andy-burnham-tv-licence"
     },
     {
       "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Rosebank will only earn pocket money for the UK. Burnham must ask himself: is it really worth the backlash? | Polly Toynbee",
-      "date": "30 Nov 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Tory amendment risks scuppering Northern Ireland Troubles legislation",
+      "date": "1 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/rosebank-andy-burnham-backlash"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/01/tory-amendment-risks-scuppering-northern-ireland-troubles-legislation"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
-      "date": "30 Nov 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+      "date": "1 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
-      "date": "30 Nov 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education"
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "date": "1 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
