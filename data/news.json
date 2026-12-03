@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-02T03:20:49Z",
+    "updated": "2026-12-03T08:02:13Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Politics",
+      "tag": "Housing",
       "tag_class": "tc-c",
-      "headline": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
-      "date": "1 Dec 2026",
+      "headline": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+      "date": "3 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder"
     },
     {
       "id": "2",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Ministers consider tougher rules to remove eating disorder posts",
-      "date": "1 Dec 2026",
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Five things that could shape this year's Scottish Budget",
+      "date": "3 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Gaza",
-      "tag_class": "tc-f",
-      "headline": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
-      "date": "1 Dec 2026",
+      "tag": "Immigration",
+      "tag_class": "tc-c",
+      "headline": "Former RAF base could house 1,700 asylum seekers",
+      "date": "3 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "It\u2019s time for Burnham to choose his poison at Thames Water | Nils Pratley",
-      "date": "1 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Mayor says naked image claims are 'utter nonsense'",
+      "date": "3 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 as it happened",
-      "date": "1 Dec 2026",
+      "headline": "From TikTok to AI, what is really in Labour\u2019s education plans for England?",
+      "date": "3 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
+      "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england"
     },
     {
       "id": "6",
-      "tag": "Politics",
+      "tag": "Immigration",
       "tag_class": "tc-c",
-      "headline": "Honest Bob Jenrick finally gets to the truth: \u2018Don\u2019t trust politicians\u2019",
-      "date": "1 Dec 2026",
+      "headline": "Shabana Mahmood\u2019s asylum overhaul will embed \u2018chaos and misery\u2019, warns refugee charity",
+      "date": "3 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/01/honest-bob-jenrick-finally-gets-to-the-truth-dont-trust-politicians"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "An opposition that prefers Elon Musk to the BBC has lost touch with the real Britain | Rafael Behr",
-      "date": "1 Dec 2026",
+      "headline": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
+      "date": "2 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/bbc-elon-musk-x-reform-conservatives-labour-andy-burnham-tv-licence"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/tories-withdraw-amendment-threatening-to-scupper-northern-ireland-troubles-legislation"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Tory amendment risks scuppering Northern Ireland Troubles legislation",
-      "date": "1 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/01/tory-amendment-risks-scuppering-northern-ireland-troubles-legislation"
+      "headline": "Decision on Rosebank oil field likely to be pushed into next year",
+      "date": "2 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-      "date": "1 Dec 2026",
+      "tag": "Defence",
+      "tag_class": "tc-d",
+      "headline": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
+      "date": "2 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
       "tag": "Economy",
       "tag_class": "tc-e",
-      "headline": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "date": "1 Dec 2026",
+      "headline": "PM expected to meet Stormont ministers over budget",
+      "date": "2 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
