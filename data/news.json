@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-03T08:02:13Z",
+    "updated": "2026-12-04T15:13:54Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Housing",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
-      "date": "3 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder"
+      "headline": "Edinburgh's tourist tax raises \u00a314.3m in first three months",
+      "date": "4 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Five things that could shape this year's Scottish Budget",
-      "date": "3 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Council leader quits after 'hostile' behaviour row",
+      "date": "4 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Immigration",
+      "tag": "Housing",
       "tag_class": "tc-c",
-      "headline": "Former RAF base could house 1,700 asylum seekers",
-      "date": "3 Dec 2026",
+      "headline": "Equalities head warns conversion practices bill risks criminalising parents",
+      "date": "4 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Mayor says naked image claims are 'utter nonsense'",
-      "date": "3 Dec 2026",
+      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "date": "4 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "From TikTok to AI, what is really in Labour\u2019s education plans for England?",
-      "date": "3 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england"
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "OECD upgrades UK growth outlook but  says inflation risks remain",
+      "date": "4 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6",
-      "tag": "Immigration",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Shabana Mahmood\u2019s asylum overhaul will embed \u2018chaos and misery\u2019, warns refugee charity",
-      "date": "3 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity"
+      "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "date": "4 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
-      "date": "2 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/02/tories-withdraw-amendment-threatening-to-scupper-northern-ireland-troubles-legislation"
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Gilruth denies Scottish Budget 'creative accounting' claims",
+      "date": "4 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Decision on Rosebank oil field likely to be pushed into next year",
-      "date": "2 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+      "headline": "BBC chief says future in \u2018genuine jeopardy\u2019 as US wades into funding row",
+      "date": "4 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee"
     },
     {
       "id": "9",
-      "tag": "Defence",
-      "tag_class": "tc-d",
-      "headline": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
-      "date": "2 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
+      "date": "4 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/andy-burnham-homelessness-england-christmas-labour"
     },
     {
       "id": "10",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "PM expected to meet Stormont ministers over budget",
-      "date": "2 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "US raises 'concerns' over BBC licence fee plans for streaming users",
+      "date": "4 Dec 2026",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827"
     }
   ]
 }
