@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-04T15:13:54Z",
+    "updated": "2026-12-05T15:52:11Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Edinburgh's tourist tax raises \u00a314.3m in first three months",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss"
+      "headline": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Council leader quits after 'hostile' behaviour row",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss"
+      "headline": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
     },
     {
       "id": "3",
-      "tag": "Housing",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Equalities head warns conversion practices bill risks criminalising parents",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss"
+      "headline": "How a \u2018completely fake\u2019 phone call is linked to MI6 chief\u2019s warning about Russian cyber-attacks",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "date": "4 Dec 2026",
+      "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "date": "5 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "OECD upgrades UK growth outlook but  says inflation risks remain",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
     },
     {
       "id": "6",
-      "tag": "Politics",
+      "tag": "Election",
       "tag_class": "tc-c",
-      "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      "headline": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates"
     },
     {
       "id": "7",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Gilruth denies Scottish Budget 'creative accounting' claims",
-      "date": "4 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "FT journalists escalate row over order to return to office four days a week",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "BBC chief says future in \u2018genuine jeopardy\u2019 as US wades into funding row",
-      "date": "4 Dec 2026",
+      "headline": "\u2018Where truth and justice matter\u2019: Manchester council acknowledges how enslavement shaped city",
+      "date": "5 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee"
+      "url": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
-      "date": "4 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now\u2019s the time to decide | Gaby Hinsliff",
+      "date": "5 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/andy-burnham-homelessness-england-christmas-labour"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster"
     },
     {
       "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "US raises 'concerns' over BBC licence fee plans for streaming users",
-      "date": "4 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827"
+      "headline": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
+      "date": "5 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches"
     }
   ]
 }
