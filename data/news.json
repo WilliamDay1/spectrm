@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-05T15:52:11Z",
+    "updated": "2026-12-06T15:53:50Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
-      "date": "5 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+      "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "date": "6 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
-      "date": "5 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+      "headline": "Business secretary warns against laws to slow AI development",
+      "date": "6 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "How a \u2018completely fake\u2019 phone call is linked to MI6 chief\u2019s warning about Russian cyber-attacks",
-      "date": "5 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "date": "6 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "date": "5 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+      "headline": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
+      "date": "6 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "date": "5 Dec 2026",
+      "headline": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
+      "url": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick"
     },
     {
       "id": "6",
-      "tag": "Election",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-      "date": "5 Dec 2026",
+      "headline": "UK business secretary rejects calls for new law to regulate AI",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates"
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "FT journalists escalate row over order to return to office four days a week",
-      "date": "5 Dec 2026",
+      "headline": "Unions urge MPs to back plan of up to \u00a340bn for parliament \u2013 or put lives at risk",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u2018Where truth and justice matter\u2019: Manchester council acknowledges how enslavement shaped city",
-      "date": "5 Dec 2026",
+      "headline": "Don\u2019t watch the BBC? Doesn\u2019t matter, you should still pay for it \u2013 and here\u2019s why | John Mair",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/bbc-tv-licence-lisa-nandy-streaming-netflix"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now\u2019s the time to decide | Gaby Hinsliff",
-      "date": "5 Dec 2026",
+      "headline": "UK prosecution of ousted Myanmar ambassador \u2018undermines\u2019 ICJ genocide ruling",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster"
+      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
     },
     {
       "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
-      "date": "5 Dec 2026",
+      "tag": "Gaza",
+      "tag_class": "tc-f",
+      "headline": "UK\u2019s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+      "date": "6 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches"
+      "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband"
     }
   ]
 }
