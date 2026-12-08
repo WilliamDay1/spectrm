@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-07T20:04:25Z",
+    "updated": "2026-12-08T18:56:35Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-      "date": "7 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Tories say Palace of Westminster restoration should focus on \u2018essential works\u2019 ahead of vote \u2013 UK politics live",
+      "date": "8 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates"
     },
     {
       "id": "2",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Will Andy Burnham hand Thames Water over to customers? \u2013 podcast",
-      "date": "7 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "MPs set to vote on initial \u00a33bn plan to revamp Parliament",
+      "date": "8 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham mulls turning Thames Water into non-profit firm owned by customers",
-      "date": "7 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "BBC licence fee cut alongside \u2018Netflix tax\u2019 would leave it worse off, insiders say",
+      "date": "8 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/07/andy-burnham-thames-water-non-profit-firm-mutual-model"
+      "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk"
     },
     {
       "id": "4",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales \u2013 as it happened",
-      "date": "7 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Nick Clegg calls on ministers to protect children from AI chatbots that \u2018dupe\u2019 users",
+      "date": "8 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
     },
     {
       "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords",
-      "date": "7 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss"
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Reform UK and Restore Britain make \u2018hostile environment\u2019 pact in Norfolk",
+      "date": "8 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/08/reform-uk-and-restore-britain-make-hostile-environment-pact-in-norfolk"
     },
     {
       "id": "6",
-      "tag": "NHS",
-      "tag_class": "tc-h",
-      "headline": "Stealth secretary\u2019s late-night hospital visits remind me of my own post-heart attack corridor care | John Crace",
-      "date": "7 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/stealth-secretary-yvette-cooper-hospital-visits-corridor-care"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "What we know about Burnham's meetings with Man City",
+      "date": "8 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "BBC holds urgent talks after public backlash over licence fee plans",
-      "date": "7 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix"
+      "headline": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "date": "8 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
-      "tag": "Election",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "What will Labour\u2019s education plan mean for England\u2019s left-behind children? This headteacher told me | Polly Toynbee",
-      "date": "7 Dec 2026",
+      "headline": "UK troops dig trenches in Estonia to \u2018deter Russian aggression\u2019",
+      "date": "8 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/uk-troops-dig-trenches-in-estonia-to-deter-russian-aggression"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "The Burnham bounce is over. Time for the PM to devise a bold plan \u2013 and get progressives behind it | Neal Lawson",
-      "date": "7 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/andy-burnham-bounce-over-bold-plan-progressives"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Household levy being considered for BBC funding, minister confirms",
+      "date": "8 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Peter Murrell wants embezzlement victims to be compensated 'as soon as possible'",
-      "date": "7 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/peter-murrell-wants-embezzlement-victims-to-be-compensated-as-soon-as-possible-13583975"
+      "headline": "Yet another press conference for bored Kemi \u2013 the politician who can\u2019t say \u2018sorry\u2019 | John Crace",
+      "date": "8 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/08/yet-another-press-conference-for-bored-kemi-the-politician-who-cant-say-sorry"
     }
   ]
 }
