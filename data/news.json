@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-08T18:56:35Z",
+    "updated": "2026-12-09T21:31:45Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Tories say Palace of Westminster restoration should focus on \u2018essential works\u2019 ahead of vote \u2013 UK politics live",
-      "date": "8 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates"
+      "headline": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "date": "9 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "MPs set to vote on initial \u00a33bn plan to revamp Parliament",
-      "date": "8 Dec 2026",
+      "headline": "Labour Party investigating potential hack of members' details",
+      "date": "9 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "BBC licence fee cut alongside \u2018Netflix tax\u2019 would leave it worse off, insiders say",
-      "date": "8 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk"
+      "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "date": "9 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Nick Clegg calls on ministers to protect children from AI chatbots that \u2018dupe\u2019 users",
-      "date": "8 Dec 2026",
+      "headline": "Abuse of women and girls through tech is increasing, UK attorney general says",
+      "date": "9 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
+      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves"
     },
     {
       "id": "5",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Reform UK and Restore Britain make \u2018hostile environment\u2019 pact in Norfolk",
-      "date": "8 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "The Guardian view on children and social media: putting barriers in big tech\u2019s way | Editorial",
+      "date": "9 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/08/reform-uk-and-restore-britain-make-hostile-environment-pact-in-norfolk"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-children-and-social-media-putting-barriers-in-big-tech-way"
     },
     {
       "id": "6",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "What we know about Burnham's meetings with Man City",
-      "date": "8 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss"
+      "headline": "Kemi wants to oppose whatever Burnham does with the BBC. The problem is, he can\u2019t decide",
+      "date": "9 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/kemi-wants-to-oppose-whatever-burnham-does-with-the-bbc-the-problem-is-he-cant-decide"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "date": "8 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+      "headline": "Why the BBC and licence fee are under pressure, in six charts",
+      "date": "9 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
     },
     {
       "id": "8",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "UK troops dig trenches in Estonia to \u2018deter Russian aggression\u2019",
-      "date": "8 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Farage says he would speak to Germany\u2019s AfD \u2013 and Burnham should too",
+      "date": "9 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/uk-troops-dig-trenches-in-estonia-to-deter-russian-aggression"
+      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Household levy being considered for BBC funding, minister confirms",
-      "date": "8 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss"
+      "tag": "Energy",
+      "tag_class": "tc-e",
+      "headline": "John Healey promises to put \u2018cheap energy first\u2019 in 10-year plan",
+      "date": "9 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan"
     },
     {
       "id": "10",
-      "tag": "Politics",
+      "tag": "Housing",
       "tag_class": "tc-c",
-      "headline": "Yet another press conference for bored Kemi \u2013 the politician who can\u2019t say \u2018sorry\u2019 | John Crace",
-      "date": "8 Dec 2026",
+      "headline": "BBC will \u2018cease to exist\u2019 in current form without licence fee reform \u2013\u00a0Lisa Nandy",
+      "date": "9 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/08/yet-another-press-conference-for-bored-kemi-the-politician-who-cant-say-sorry"
+      "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
     }
   ]
 }
