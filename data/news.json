@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-09T21:31:45Z",
+    "updated": "2026-12-10T23:19:59Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "date": "9 Dec 2026",
+      "headline": "Construction jobs shielded as visa rules tightened further",
+      "date": "10 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
-      "tag": "Politics",
+      "tag": "Devolution",
       "tag_class": "tc-c",
-      "headline": "Labour Party investigating potential hack of members' details",
-      "date": "9 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
+      "headline": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+      "date": "10 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "date": "9 Dec 2026",
+      "headline": "New Forest not split in new councils' reorganisation plan",
+      "date": "10 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Abuse of women and girls through tech is increasing, UK attorney general says",
-      "date": "9 Dec 2026",
+      "headline": "The Guardian view on social care reform: a constructive cross-party discussion is a good start | Editorial",
+      "date": "10 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-social-care-reform-a-constructive-cross-party-discussion-is-a-good-start"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The Guardian view on children and social media: putting barriers in big tech\u2019s way | Editorial",
-      "date": "9 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-children-and-social-media-putting-barriers-in-big-tech-way"
+      "headline": "Lords back first stage of Parliament restoration due to cost \u00a33bn",
+      "date": "10 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824l03n9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Kemi wants to oppose whatever Burnham does with the BBC. The problem is, he can\u2019t decide",
-      "date": "9 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
+      "date": "10 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/kemi-wants-to-oppose-whatever-burnham-does-with-the-bbc-the-problem-is-he-cant-decide"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Why the BBC and licence fee are under pressure, in six charts",
-      "date": "9 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
+      "headline": "Councillor suspended for using racial slur in meeting",
+      "date": "10 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c6y49en7zq0xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Farage says he would speak to Germany\u2019s AfD \u2013 and Burnham should too",
-      "date": "9 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK politics: Khan must defend \u2018decade of underperformance\u2019 if he runs again, says Tories\u2019 Cleverly \u2013 as it happened",
+      "date": "10 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
     },
     {
       "id": "9",
-      "tag": "Energy",
-      "tag_class": "tc-e",
-      "headline": "John Healey promises to put \u2018cheap energy first\u2019 in 10-year plan",
-      "date": "9 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "I've stockpiled a lot of water in case of emergency, says Badenoch",
+      "date": "10 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
-      "tag": "Housing",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "BBC will \u2018cease to exist\u2019 in current form without licence fee reform \u2013\u00a0Lisa Nandy",
-      "date": "9 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
+      "headline": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+      "date": "10 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
