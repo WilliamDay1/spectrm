@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-10T23:19:59Z",
+    "updated": "2026-12-11T23:50:06Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Construction jobs shielded as visa rules tightened further",
-      "date": "10 Dec 2026",
+      "headline": "MP Sultana quits Your Party she founded with Corbyn",
+      "date": "11 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
-      "tag": "Devolution",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-      "date": "10 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs"
+      "headline": "Driving tests facing disruption from strike action next week",
+      "date": "11 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "New Forest not split in new councils' reorganisation plan",
-      "date": "10 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "date": "11 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "The Guardian view on social care reform: a constructive cross-party discussion is a good start | Editorial",
-      "date": "10 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "No 10 publishes Man City dossier outlining Burnham\u2019s meetings with club \u2013 as it happened",
+      "date": "11 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-social-care-reform-a-constructive-cross-party-discussion-is-a-good-start"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
     },
     {
       "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Lords back first stage of Parliament restoration due to cost \u00a33bn",
-      "date": "10 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824l03n9o?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham promises \u2018profound\u2019 change for struggling families in 10-year plan",
+      "date": "11 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
-      "date": "10 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs"
+      "headline": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "date": "11 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Councillor suspended for using racial slur in meeting",
-      "date": "10 Dec 2026",
+      "headline": "Labour Party systems offline over weekend after data hack",
+      "date": "11 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6y49en7zq0xo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK politics: Khan must defend \u2018decade of underperformance\u2019 if he runs again, says Tories\u2019 Cleverly \u2013 as it happened",
-      "date": "10 Dec 2026",
+      "headline": "The Guardian view on BBC funding: ministers let a leak do their talking | Editorial",
+      "date": "11 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-bbc-funding-ministers-let-a-leak-do-their-talking"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-      "date": "10 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "No decision has been made on BBC funding yet, says Burnham",
+      "date": "11 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-      "date": "10 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham faces growing calls within Labour to delay BBC funding announcement",
+      "date": "11 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table"
     }
   ]
 }
