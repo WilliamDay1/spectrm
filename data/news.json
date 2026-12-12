@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-11T23:50:06Z",
+    "updated": "2026-12-12T22:36:34Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "MP Sultana quits Your Party she founded with Corbyn",
-      "date": "11 Dec 2026",
+      "headline": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "date": "12 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Driving tests facing disruption from strike action next week",
-      "date": "11 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "date": "12 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "date": "11 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK seeks Trump backing for major debt deal for poorer countries",
+      "date": "12 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
     },
     {
       "id": "4",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "No 10 publishes Man City dossier outlining Burnham\u2019s meetings with club \u2013 as it happened",
-      "date": "11 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK\u2019s nuclear agency forced to suspend operations after cybersecurity breach",
+      "date": "12 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+      "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
     },
     {
       "id": "5",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham promises \u2018profound\u2019 change for struggling families in 10-year plan",
-      "date": "11 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Zarah Sultana quits Your Party after accusing its leaders of \u2018bullying\u2019",
+      "date": "12 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan"
+      "url": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying"
     },
     {
       "id": "6",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "date": "11 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "date": "12 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Labour Party systems offline over weekend after data hack",
-      "date": "11 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss"
+      "headline": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+      "date": "12 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The Guardian view on BBC funding: ministers let a leak do their talking | Editorial",
-      "date": "11 Dec 2026",
+      "headline": "Nearly \u00a340bn for MPs to renovate their own offices? This vanity is all that\u2019s wrong with Britain\u2019s big projects | Simon Jenkins",
+      "date": "12 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-bbc-funding-ministers-let-a-leak-do-their-talking"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/12/billions-mps-offices-britain-projects-planning-building-headlines"
     },
     {
       "id": "9",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "No decision has been made on BBC funding yet, says Burnham",
-      "date": "11 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss"
+      "headline": "Bins, beers and Burnham: on the road with the PM \u2013 podcast",
+      "date": "12 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/12/bins-beers-and-burnham-on-the-road-with-the-pm-podcast"
     },
     {
       "id": "10",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham faces growing calls within Labour to delay BBC funding announcement",
-      "date": "11 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table"
+      "headline": "Burnham insists 10-year-plan will show he can face up to decisions",
+      "date": "12 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
