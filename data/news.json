@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-15T02:28:34Z",
+    "updated": "2026-12-16T02:32:18Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "headline": "Andy Burnham prepares to cut licence fee in plan to secure BBC\u2019s future",
       "date": "15 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Social care in England \u2018fundamentally flawed\u2019, Louise Casey\u2019s damning report finds",
+      "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
       "date": "15 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be \u2018challenge\u2019",
-      "date": "14 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
+      "date": "15 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK electric vehicle sales target to be cut by government",
-      "date": "14 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
+      "headline": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+      "date": "15 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn"
     },
     {
       "id": "5",
-      "tag": "Defence",
-      "tag_class": "tc-d",
-      "headline": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-      "date": "14 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Scottish government opposes BBC licence fee council tax add-on",
+      "date": "15 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Ex-MP's face 'turned evil' before alleged groping",
-      "date": "14 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "SNP stands in way of Burnham\u2019s plan to water down UK electric vehicle target",
+      "date": "15 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
     },
     {
       "id": "7",
-      "tag": "Defence",
-      "tag_class": "tc-d",
-      "headline": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "date": "14 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "The Guardian view on Andy Burnham\u2019s 10-year plan: taking back control of the cost of living | Editorial",
+      "date": "15 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living"
     },
     {
       "id": "8",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
-      "date": "14 Dec 2026",
+      "tag": "Defence",
+      "tag_class": "tc-d",
+      "headline": "Boris emerges from irrelevance, his biggest fear, to spout rubbish on Ukraine | John Crace",
+      "date": "15 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty"
+      "url": "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Badenoch claims Burnham not being transparent about dealings with Man City \u2013 as it happened",
-      "date": "14 Dec 2026",
+      "tag": "Defence",
+      "tag_class": "tc-d",
+      "headline": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 as it happened",
+      "date": "15 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates"
     },
     {
       "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "How Russian hackers are targeting UK infrastructure - The Latest",
-      "date": "14 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "South East Water\u2019s funding flop makes it clear: Burnham must define \u2018public control\u2019 | Nils Pratley",
+      "date": "15 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/14/how-russian-hackers-are-targeting-uk-infrastructure-the-latest"
+      "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control"
     }
   ]
 }
