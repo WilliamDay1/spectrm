@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-16T17:29:15Z",
+    "updated": "2026-12-17T13:38:57Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "New BBC licence fee will be \u00a3100 for poorer households and HQ should move out of London, Nandy says \u2013 UK politics live",
-      "date": "16 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan \u2013 UK politics live",
+      "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
     },
     {
       "id": "2",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham ready to cut public spending to fund 10-year plan as he warns of \u2018tough decisions\u2019",
-      "date": "16 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-cut-spending-10-year-plan-tough-decisions"
+      "headline": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+      "date": "17 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
-      "date": "16 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss"
+      "headline": "Lords to be scrapped and replaced with elected senate by 2030 under Burnham\u2019s 10-year plan",
+      "date": "17 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
     },
     {
       "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "BBC will die without licence fee overhaul, says Lisa Nandy",
-      "date": "16 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "At a glance: What's in Andy Burnham's 10-year plan?",
+      "date": "17 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Landlords who fail to fix properties face fast-track seizure",
-      "date": "16 Dec 2026",
+      "headline": "PM promises free bus fares for some teens as part of 10-year plan",
+      "date": "17 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The \u00a3150 question: winners and losers from the new model of BBC funding | Daniel Boffey",
-      "date": "16 Dec 2026",
+      "headline": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+      "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides"
+      "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives"
     },
     {
       "id": "7",
-      "tag": "Politics",
+      "tag": "Election",
       "tag_class": "tc-c",
-      "headline": "Amid the row over a \u00a3150 licence fee, know this: a viable BBC is essential to Britain. It\u2019s a battle Labour must win | David Blunkett",
-      "date": "16 Dec 2026",
+      "headline": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
+      "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/150-pound-licence-fee-row-bbc-britain-labour"
+      "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat"
     },
     {
       "id": "8",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "We can say it now: Britain has a strong PM again. But Labour must not become a cult of personality | Andy Beckett",
-      "date": "16 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham promises to \u2018build a more hopeful Britain\u2019 by investing in young people",
+      "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/britain-prime-minister-labour-cult-of-personality-andy-burnham"
+      "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-      "date": "16 Dec 2026",
+      "headline": "Blair and Bush \u2018caught short\u2019 by their forces\u2019 strikes on Iraq in 2001, files reveal",
+      "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy"
+      "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
     },
     {
       "id": "10",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-      "date": "16 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss"
+      "headline": "Burnham to offer free travel for teenagers and bring England\u2019s buses under public control",
+      "date": "17 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan"
     }
   ]
 }
