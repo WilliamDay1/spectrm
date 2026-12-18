@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-17T13:38:57Z",
+    "updated": "2026-12-18T13:12:29Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan \u2013 UK politics live",
-      "date": "17 Dec 2026",
+      "headline": "Burnham says Britain can\u2019t be a \u2018museum state\u2019 as he denies rift with king over Lords reform \u2013 UK politics live",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
     },
     {
       "id": "2",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
-      "date": "17 Dec 2026",
+      "tag": "Devolution",
+      "tag_class": "tc-c",
+      "headline": "Court challenge over call for further SNP finances probe",
+      "date": "18 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm5y111g5wjlo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Lords to be scrapped and replaced with elected senate by 2030 under Burnham\u2019s 10-year plan",
-      "date": "17 Dec 2026",
+      "headline": "Insults hurled by Boris Johnson at Andy Burnham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia"
     },
     {
       "id": "4",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "At a glance: What's in Andy Burnham's 10-year plan?",
-      "date": "17 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
+      "date": "18 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Politics",
+      "tag": "Immigration",
       "tag_class": "tc-c",
-      "headline": "PM promises free bus fares for some teens as part of 10-year plan",
-      "date": "17 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss"
+      "headline": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
+      "date": "18 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
-      "date": "17 Dec 2026",
+      "headline": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives"
+      "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords"
     },
     {
       "id": "7",
-      "tag": "Election",
-      "tag_class": "tc-c",
-      "headline": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
-      "date": "17 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Palace statement was 'reasonable', Burnham says",
+      "date": "18 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham promises to \u2018build a more hopeful Britain\u2019 by investing in young people",
-      "date": "17 Dec 2026",
+      "tag": "Energy",
+      "tag_class": "tc-e",
+      "headline": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people"
+      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Blair and Bush \u2018caught short\u2019 by their forces\u2019 strikes on Iraq in 2001, files reveal",
-      "date": "17 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "I don\u2019t know if Burnham\u2019s 10-year plan is a \u2018socialist wishlist\u2019 \u2013 but I now see hope for the future | Polly Toynbee",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/andy-burnham-10-year-plan-hope-for-the-future"
     },
     {
       "id": "10",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham to offer free travel for teenagers and bring England\u2019s buses under public control",
+      "headline": "Higher benefits for people who have paid into system under Burnham\u2019s plan",
       "date": "17 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan"
+      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan"
     }
   ]
 }
