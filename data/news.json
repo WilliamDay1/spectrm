@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-18T13:12:29Z",
+    "updated": "2026-12-19T12:39:26Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham says Britain can\u2019t be a \u2018museum state\u2019 as he denies rift with king over Lords reform \u2013 UK politics live",
-      "date": "18 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+      "headline": "Burnham defends plans to abolish House of Lords - as 'rift' with palace denied",
+      "date": "19 Dec 2026",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
     },
     {
       "id": "2",
-      "tag": "Devolution",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Court challenge over call for further SNP finances probe",
-      "date": "18 Dec 2026",
+      "headline": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+      "date": "19 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y111g5wjlo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Insults hurled by Boris Johnson at Andy Burnham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
-      "date": "18 Dec 2026",
+      "headline": "Burnham \u2018welcomes\u2019 king\u2019s comments on plans to abolish House of Lords",
+      "date": "19 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia"
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
-      "date": "18 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss"
+      "headline": "The UK\u2019s House of Lords has been around for 700 years. Can it be abolished just like that?",
+      "date": "19 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
     },
     {
       "id": "5",
-      "tag": "Immigration",
-      "tag_class": "tc-c",
-      "headline": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
-      "date": "18 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "End of the line for extortionate fares? Passengers react to Burnham\u2019s rail plans",
+      "date": "19 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
+      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-      "date": "18 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords"
+      "headline": "The council chief, the consultant and the \u00a35k 'culture-change' chat",
+      "date": "19 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "7",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Palace statement was 'reasonable', Burnham says",
-      "date": "18 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Ten lessons for leaders and for life \u2013 from the man who rescued Barcelona | Elena Moya i Pereira",
+      "date": "19 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
     },
     {
       "id": "8",
-      "tag": "Energy",
-      "tag_class": "tc-e",
-      "headline": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
-      "date": "18 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+      "date": "19 Dec 2026",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "I don\u2019t know if Burnham\u2019s 10-year plan is a \u2018socialist wishlist\u2019 \u2013 but I now see hope for the future | Polly Toynbee",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Fresh talks on future of Chagos Islands set for new year",
       "date": "18 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/andy-burnham-10-year-plan-hope-for-the-future"
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Higher benefits for people who have paid into system under Burnham\u2019s plan",
-      "date": "17 Dec 2026",
+      "headline": "UK politics: \u2018I sent 10-year plan to the king in advance,\u2019 says Burnham \u2013 as it happened",
+      "date": "18 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
     }
   ]
 }
