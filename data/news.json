@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-19T12:39:26Z",
+    "updated": "2026-12-20T12:45:22Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham defends plans to abolish House of Lords - as 'rift' with palace denied",
-      "date": "19 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+      "headline": "Will Burnham\u2019s 10-year plan really change Britain? This family\u2019s story shows the scale of the challenge | John Harris",
+      "date": "20 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
-      "date": "19 Dec 2026",
+      "headline": "Briefings against King over Lords plan must stop, says No 10",
+      "date": "20 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham \u2018welcomes\u2019 king\u2019s comments on plans to abolish House of Lords",
-      "date": "19 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "No 10 tries to find source of briefing against king in House of Lords row",
+      "date": "20 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+      "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The UK\u2019s House of Lords has been around for 700 years. Can it be abolished just like that?",
-      "date": "19 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
+      "headline": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+      "date": "20 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "End of the line for extortionate fares? Passengers react to Burnham\u2019s rail plans",
-      "date": "19 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "date": "20 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "The council chief, the consultant and the \u00a35k 'culture-change' chat",
-      "date": "19 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss"
+      "headline": "How do \u2018regional\u2019 second chambers work in other countries \u2013 and what can they teach the UK?",
+      "date": "20 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk"
     },
     {
       "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Ten lessons for leaders and for life \u2013 from the man who rescued Barcelona | Elena Moya i Pereira",
-      "date": "19 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "What happened next: the Peter Mandelson vetting scandal \u2013 and the downfall of Keir Starmer",
+      "date": "20 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
+      "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer"
     },
     {
       "id": "8",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+      "headline": "Burnham demands anonymous briefings against King Charles \u2018stop immediately\u2019",
       "date": "19 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Fresh talks on future of Chagos Islands set for new year",
-      "date": "18 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
+      "headline": "Thank God for Reform\u2019s very white Christmas",
+      "date": "19 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas"
     },
     {
       "id": "10",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "UK politics: \u2018I sent 10-year plan to the king in advance,\u2019 says Burnham \u2013 as it happened",
-      "date": "18 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+      "date": "19 Dec 2026",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
     }
   ]
 }
