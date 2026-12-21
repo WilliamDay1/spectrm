@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-20T12:45:22Z",
+    "updated": "2026-12-21T15:57:56Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Will Burnham\u2019s 10-year plan really change Britain? This family\u2019s story shows the scale of the challenge | John Harris",
-      "date": "20 Dec 2026",
+      "headline": "Burnham says he wants to \u2018take action\u2019 against those behind anti-Palace briefings \u2013 UK politics live",
+      "date": "21 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge"
+      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Briefings against King over Lords plan must stop, says No 10",
-      "date": "20 Dec 2026",
+      "headline": "Government says councils confident they can offer rough sleepers route off street by Christmas",
+      "date": "21 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "No 10 tries to find source of briefing against king in House of Lords row",
-      "date": "20 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
+      "headline": "PM vows to take action after anonymous briefings against the King",
+      "date": "21 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-      "date": "20 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
+      "date": "21 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-      "date": "20 Dec 2026",
+      "headline": "When millionaires and billionaires say we should pay more tax, we\u2019re called hypocrites. Well, so be it | Nick Marple",
+      "date": "21 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/millionaires-billionaires-pay-more-tax-elon-musk-lewis-hamilton"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "How do \u2018regional\u2019 second chambers work in other countries \u2013 and what can they teach the UK?",
-      "date": "20 Dec 2026",
+      "headline": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+      "date": "21 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk"
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
     },
     {
       "id": "7",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "What happened next: the Peter Mandelson vetting scandal \u2013 and the downfall of Keir Starmer",
-      "date": "20 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Lack of economic hope in UK puts democracy at risk, study finds",
+      "date": "21 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer"
+      "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study"
     },
     {
       "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham demands anonymous briefings against King Charles \u2018stop immediately\u2019",
-      "date": "19 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "date": "21 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Thank God for Reform\u2019s very white Christmas",
-      "date": "19 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas"
+      "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "date": "21 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-      "date": "19 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+      "headline": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+      "date": "21 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts"
     }
   ]
 }
