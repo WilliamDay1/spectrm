@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-22T14:29:07Z",
+    "updated": "2026-12-23T14:12:47Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases \u2013 UK politics live",
-      "date": "22 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "date": "23 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Greens propose UK network of community diners to tackle cost of living and loneliness",
-      "date": "22 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness"
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Farage to receive state-funded armed security after increase in threats",
+      "date": "23 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
-      "date": "22 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Labour defends police cuts plan, amid reports number of forces will be halved \u2013 UK politics live",
+      "date": "23 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
     },
     {
       "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
-      "date": "22 Dec 2026",
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Stormont must raise extra \u00a3175m as part of budget deal",
+      "date": "23 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham says men and boys need to call out abuse after Joanne Young case",
-      "date": "22 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss"
+      "tag": "Election",
+      "tag_class": "tc-c",
+      "headline": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
+      "date": "23 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise"
     },
     {
       "id": "6",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham urges Stormont parties to agree multi-year budget",
-      "date": "22 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss"
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+      "date": "23 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
     },
     {
       "id": "7",
-      "tag": "Immigration",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Protests over council's asylum housing vote",
-      "date": "22 Dec 2026",
+      "headline": "Government to quash approval of large solar farm",
+      "date": "23 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK living standards stagnated in third quarter of year \u2013 ONS",
-      "date": "22 Dec 2026",
+      "headline": "\u2018Nonsense\u2019: Polanski rejects criticism over handling of Zionism motion",
+      "date": "23 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons"
+      "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
-      "date": "22 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "\u2018Greens will rise again\u2019: why Zack Polanski believes his party is still relevant \u2013 podcast",
+      "date": "23 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes"
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast"
     },
     {
       "id": "10",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Second Reform UK councillor suspended by party",
-      "date": "22 Dec 2026",
+      "tag": "NHS",
+      "tag_class": "tc-h",
+      "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "date": "23 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6jdd535lp9no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
