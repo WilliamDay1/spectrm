@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-23T14:12:47Z",
+    "updated": "2026-12-24T14:14:54Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "date": "23 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
+      "headline": "It should be easier for women to have more babies, says minister \u2013 UK politics live",
+      "date": "24 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live"
     },
     {
       "id": "2",
       "tag": "Reform",
       "tag_class": "tc-ref",
-      "headline": "Farage to receive state-funded armed security after increase in threats",
-      "date": "23 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
+      "headline": "Nigel Farage to be given taxpayer-funded armed security",
+      "date": "24 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Labour defends police cuts plan, amid reports number of forces will be halved \u2013 UK politics live",
-      "date": "23 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
+      "headline": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "date": "24 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Stormont must raise extra \u00a3175m as part of budget deal",
-      "date": "23 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
+      "date": "24 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet"
     },
     {
       "id": "5",
-      "tag": "Election",
-      "tag_class": "tc-c",
-      "headline": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
-      "date": "23 Dec 2026",
+      "tag": "Defence",
+      "tag_class": "tc-d",
+      "headline": "Russia summons former UK defence secretary Ben Wallace to military court",
+      "date": "24 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court"
     },
     {
       "id": "6",
       "tag": "Reform",
       "tag_class": "tc-ref",
-      "headline": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "date": "23 Dec 2026",
+      "headline": "Farage says tax authorities are \u2018all over\u2019 him, prompting fresh speculation about HMRC investigation",
+      "date": "24 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation"
     },
     {
       "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Government to quash approval of large solar farm",
-      "date": "23 Dec 2026",
+      "tag": "Defence",
+      "tag_class": "tc-d",
+      "headline": "Drone restrictions introduced at over 150 UK defence sites",
+      "date": "24 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u2018Nonsense\u2019: Polanski rejects criticism over handling of Zionism motion",
-      "date": "23 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party"
+      "headline": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
+      "date": "24 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u2018Greens will rise again\u2019: why Zack Polanski believes his party is still relevant \u2013 podcast",
-      "date": "23 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast"
+      "headline": "What your nativity role says about your politics",
+      "date": "24 Dec 2026",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/what-your-nativity-role-says-about-your-politics-13626738"
     },
     {
       "id": "10",
-      "tag": "NHS",
-      "tag_class": "tc-h",
-      "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "date": "23 Dec 2026",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "date": "24 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
