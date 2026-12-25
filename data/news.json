@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-24T14:14:54Z",
+    "updated": "2026-12-25T14:11:22Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "It should be easier for women to have more babies, says minister \u2013 UK politics live",
-      "date": "24 Dec 2026",
+      "headline": "\u2018I missed out, lots of dads do\u2019: Neil Kinnock joins push for longer paid paternity leave",
+      "date": "25 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live"
+      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock"
     },
     {
       "id": "2",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Nigel Farage to be given taxpayer-funded armed security",
-      "date": "24 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze",
+      "date": "25 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security"
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
     },
     {
       "id": "3",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "date": "24 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "2026: a year in political cartoons \u2013 from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
+      "date": "25 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai"
     },
     {
       "id": "4",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
-      "date": "24 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
+      "date": "25 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet"
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
     },
     {
       "id": "5",
-      "tag": "Defence",
-      "tag_class": "tc-d",
-      "headline": "Russia summons former UK defence secretary Ben Wallace to military court",
-      "date": "24 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "So 2026 proved to be a year of reckoning after all \u2013 and contained more than a few seeds of hope | Jonathan Freedland",
+      "date": "25 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
     },
     {
       "id": "6",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Farage says tax authorities are \u2018all over\u2019 him, prompting fresh speculation about HMRC investigation",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Labour minister's birth rate comments 'worrying', academic says",
       "date": "24 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation"
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/labour-ministers-birth-rate-comments-worrying-academic-says-13627329"
     },
     {
       "id": "7",
-      "tag": "Defence",
-      "tag_class": "tc-d",
-      "headline": "Drone restrictions introduced at over 150 UK defence sites",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Index on Censorship blocked by countries named on its \u2018tyrant of the year\u2019 list",
       "date": "24 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
+      "headline": "Reform includes children\u2019s commissioner and Shelter on \u2018anti-party\u2019 blocklist",
       "date": "24 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "What your nativity role says about your politics",
+      "headline": "Make it easier for women to have babies, says Bridget Phillipson",
       "date": "24 Dec 2026",
-      "source": "Sky News Politics",
-      "url": "https://news.sky.com/story/what-your-nativity-role-says-about-your-politics-13626738"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates"
     },
     {
       "id": "10",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK politics: It should be easier for women to have more babies, says minister \u2013 as it happened",
       "date": "24 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live"
     }
   ]
 }
