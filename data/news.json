@@ -1,20 +1,56 @@
 {
   "_meta": {
-    "updated": "2026-12-26T13:36:48Z",
+    "updated": "2026-12-27T13:50:05Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Flounce of the year? Keir \u2013 it\u2019s our 2026 alternative politics awards | John Crace",
-      "date": "26 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "date": "27 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards"
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
     },
     {
       "id": "2",
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "date": "27 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+    },
+    {
+      "id": "3",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Cat-astrophe at No 10? Burnham\u2019s pet dog plan gives staff paws for thought",
+      "date": "27 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10"
+    },
+    {
+      "id": "4",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+      "date": "27 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside"
+    },
+    {
+      "id": "5",
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on",
+      "date": "26 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"
+    },
+    {
+      "id": "6",
       "tag": "Devolution",
       "tag_class": "tc-c",
       "headline": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
@@ -23,76 +59,40 @@
       "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds"
     },
     {
-      "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "\u2018This is going to take longer than Christmas\u2019: how homelessness charities met Burnham\u2019s rough-sleeper challenge",
-      "date": "26 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme"
-    },
-    {
-      "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
-      "date": "26 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
-    },
-    {
-      "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "date": "25 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human"
-    },
-    {
-      "id": "6",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "\u2018I missed out, lots of dads do\u2019: Neil Kinnock joins push for longer paid paternity leave",
-      "date": "25 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock"
-    },
-    {
       "id": "7",
-      "tag": "Politics",
+      "tag": "Immigration",
       "tag_class": "tc-c",
-      "headline": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze",
-      "date": "25 Dec 2026",
+      "headline": "UK warned immigration overhaul will leave country \u2018out of step\u2019 with Europe",
+      "date": "26 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
     },
     {
       "id": "8",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "2026: a year in political cartoons \u2013 from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-      "date": "25 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Flounce of the year? Keir \u2013 it\u2019s our 2026 alternative politics awards | John Crace",
+      "date": "26 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai"
+      "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards"
     },
     {
       "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
-      "date": "25 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+      "date": "26 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "So 2026 proved to be a year of reckoning after all \u2013 and contained more than a few seeds of hope | Jonathan Freedland",
-      "date": "25 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+      "headline": "New national walking routes to be created alongside rivers in England",
+      "date": "26 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
