@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-27T13:50:05Z",
+    "updated": "2026-12-28T17:07:11Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "date": "27 Dec 2026",
+      "headline": "\u2018Just give him a chance\u2019: Andy Burnham\u2019s constituents on his first months in office",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
     },
     {
       "id": "2",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "date": "27 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
     },
     {
       "id": "3",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Cat-astrophe at No 10? Burnham\u2019s pet dog plan gives staff paws for thought",
-      "date": "27 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10"
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-      "date": "27 Dec 2026",
+      "headline": "Parliament\u2019s rules on lobbying and second jobs still fail \u2018sniff test\u2019, says top Labour MP",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside"
+      "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp"
     },
     {
       "id": "5",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on",
-      "date": "26 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Steel industry calls on UK government for \u00a32.5bn promised investment",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"
+      "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment"
     },
     {
       "id": "6",
-      "tag": "Devolution",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-      "date": "26 Dec 2026",
+      "headline": "Disability rights activist Marie Tidball on the PM\u2019s welfare reforms \u2013 podcast",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds"
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/28/disability-rights-activist-marie-tidball-welfare-reforms-podcast"
     },
     {
       "id": "7",
-      "tag": "Immigration",
+      "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK warned immigration overhaul will leave country \u2018out of step\u2019 with Europe",
-      "date": "26 Dec 2026",
+      "headline": "Labour MP urges quick rollout of employment schemes for young disabled people",
+      "date": "28 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report"
     },
     {
       "id": "8",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Flounce of the year? Keir \u2013 it\u2019s our 2026 alternative politics awards | John Crace",
-      "date": "26 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards"
+      "headline": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "date": "28 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
-      "date": "26 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss"
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "TUC: government cannot solve cost of living crisis \u2018by giving workers real-terms pay cuts\u2019",
+      "date": "28 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
     },
     {
       "id": "10",
-      "tag": "Politics",
+      "tag": "Immigration",
       "tag_class": "tc-c",
-      "headline": "New national walking routes to be created alongside rivers in England",
-      "date": "26 Dec 2026",
+      "headline": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+      "date": "27 Dec 2026",
       "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
