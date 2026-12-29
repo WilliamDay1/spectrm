@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-28T17:07:11Z",
+    "updated": "2026-12-29T15:20:09Z",
     "update_frequency": "daily"
   },
   "headlines": [
@@ -8,91 +8,91 @@
       "id": "1",
       "tag": "Leadership",
       "tag_class": "ldr",
-      "headline": "\u2018Just give him a chance\u2019: Andy Burnham\u2019s constituents on his first months in office",
-      "date": "28 Dec 2026",
+      "headline": "Burnham stops short of saying US breached international law with strikes on Cuba",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
     },
     {
       "id": "2",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile",
-      "date": "28 Dec 2026",
+      "headline": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility test again",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
-      "date": "28 Dec 2026",
+      "headline": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father"
     },
     {
       "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Parliament\u2019s rules on lobbying and second jobs still fail \u2018sniff test\u2019, says top Labour MP",
-      "date": "28 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "date": "29 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Steel industry calls on UK government for \u00a32.5bn promised investment",
-      "date": "28 Dec 2026",
+      "tag": "Energy",
+      "tag_class": "tc-e",
+      "headline": "UK determined to \u2018break link\u2019 with fossil fuels, energy minister says as Rosebank decision looms",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister"
     },
     {
       "id": "6",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Disability rights activist Marie Tidball on the PM\u2019s welfare reforms \u2013 podcast",
-      "date": "28 Dec 2026",
+      "headline": "Special educational needs overhaul in England is postcode lottery, minister says",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/28/disability-rights-activist-marie-tidball-welfare-reforms-podcast"
+      "url": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister"
     },
     {
       "id": "7",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Labour MP urges quick rollout of employment schemes for young disabled people",
-      "date": "28 Dec 2026",
+      "headline": "The best year: There\u2019s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin",
+      "date": "29 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010"
     },
     {
       "id": "8",
-      "tag": "Politics",
+      "tag": "Election",
       "tag_class": "tc-c",
-      "headline": "Public sector workers can't afford pay cuts, TUC leader warns",
-      "date": "28 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
+      "headline": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
+      "date": "29 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "TUC: government cannot solve cost of living crisis \u2018by giving workers real-terms pay cuts\u2019",
-      "date": "28 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+      "headline": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "date": "29 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "10",
-      "tag": "Immigration",
-      "tag_class": "tc-c",
-      "headline": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-      "date": "27 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "date": "29 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space"
     }
   ]
 }
