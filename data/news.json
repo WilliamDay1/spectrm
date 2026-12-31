@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-30T14:38:12Z",
+    "updated": "2026-12-31T14:49:06Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Reform UK challenged over BBC paywall plans",
+      "date": "31 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf"
+    },
+    {
+      "id": "2",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "date": "31 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "3",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "\u2018I take it personally\u2019: safeguarding minister on weight of tackling violence against women",
+      "date": "31 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/31/satvir-kaur-tackling-violence-against-women-responsibility"
+    },
+    {
+      "id": "4",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      "date": "31 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+    },
+    {
+      "id": "5",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+      "date": "30 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Badenoch and Farage criticised for silence over US attack on Cuba",
+      "date": "30 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
+    },
+    {
+      "id": "7",
+      "tag": "NHS",
+      "tag_class": "tc-h",
+      "headline": "Why does the NHS use private ambulances and how much does it pay for them?",
+      "date": "30 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health"
+    },
+    {
+      "id": "8",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+      "date": "30 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable"
+    },
+    {
+      "id": "9",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Councillor steps down to take new role with Reform",
+      "date": "30 Dec 2026",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "10",
       "tag": "Leadership",
       "tag_class": "ldr",
       "headline": "Burnham \u2018downgrading aspirations\u2019 on housebuilding, says former Starmer policy chief",
       "date": "30 Dec 2026",
       "source": "The Guardian Politics",
       "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham"
-    },
-    {
-      "id": "2",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
-      "date": "30 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations"
-    },
-    {
-      "id": "3",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Deportation review hearing for mum of Nowak killer",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "New UK-funded French task force to target small boat crossings from remote spots",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "6",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "How \u2018insidious\u2019 nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-      "date": "30 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories"
-    },
-    {
-      "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Newly released government files show concerns over George Best's funeral funding",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge de-escalation",
-      "date": "29 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
-    },
-    {
-      "id": "9",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "UK 'can't support' US strikes on Cuba, says Burnham",
-      "date": "29 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-      "date": "29 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father"
     }
   ]
 }
