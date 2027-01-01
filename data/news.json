@@ -1,98 +1,98 @@
 {
   "_meta": {
-    "updated": "2026-12-31T14:49:06Z",
+    "updated": "2027-01-01T15:15:30Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Reform UK challenged over BBC paywall plans",
-      "date": "31 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "\u2018You\u2019d think I\u2019m some kind of monster\u2019: Green party\u2019s Mothin Ali on being a rightwing target",
+      "date": "1 Jan 2027",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf"
+      "url": "https://www.theguardian.com/politics/2027/jan/01/green-party-mothin-ali-rightwing-target"
     },
     {
       "id": "2",
-      "tag": "Politics",
+      "tag": "Devolution",
       "tag_class": "tc-c",
-      "headline": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-      "date": "31 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
+      "headline": "Nuclear plant could be built in south Wales without UK government signoff",
+      "date": "1 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff"
     },
     {
       "id": "3",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "\u2018I take it personally\u2019: safeguarding minister on weight of tackling violence against women",
-      "date": "31 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/31/satvir-kaur-tackling-violence-against-women-responsibility"
+      "headline": "Number of migrants arriving in UK after crossing Channel lowest in six years",
+      "date": "1 Jan 2027",
+      "source": "Sky News Politics",
+      "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070"
     },
     {
       "id": "4",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-      "date": "31 Dec 2026",
+      "headline": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "date": "1 Jan 2027",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
     },
     {
       "id": "5",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss"
+      "headline": "Britain\u2019s pubs and churches could thrum with life again \u2013 if only the government let them | Simon Jenkins",
+      "date": "1 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities"
     },
     {
       "id": "6",
-      "tag": "Reform",
-      "tag_class": "tc-ref",
-      "headline": "Badenoch and Farage criticised for silence over US attack on Cuba",
-      "date": "30 Dec 2026",
+      "tag": "Economy",
+      "tag_class": "tc-e",
+      "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "date": "1 Jan 2027",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
     },
     {
       "id": "7",
-      "tag": "NHS",
-      "tag_class": "tc-h",
-      "headline": "Why does the NHS use private ambulances and how much does it pay for them?",
-      "date": "30 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "date": "1 Jan 2027",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health"
+      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
     },
     {
       "id": "8",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
-      "date": "30 Dec 2026",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "date": "31 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable"
+      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message"
     },
     {
       "id": "9",
       "tag": "Politics",
       "tag_class": "tc-c",
-      "headline": "Councillor steps down to take new role with Reform",
-      "date": "30 Dec 2026",
-      "source": "BBC Politics",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo?at_medium=RSS&at_campaign=rss"
+      "headline": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
+      "date": "31 Dec 2026",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old"
     },
     {
       "id": "10",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Burnham \u2018downgrading aspirations\u2019 on housebuilding, says former Starmer policy chief",
-      "date": "30 Dec 2026",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "Mahmood \u2018putting officers\u2019 lives at risk\u2019 by lending credibility to two-tier policing claims",
+      "date": "31 Dec 2026",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims"
     }
   ]
 }
