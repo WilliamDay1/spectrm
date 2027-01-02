@@ -1,20 +1,83 @@
 {
   "_meta": {
-    "updated": "2027-01-01T15:15:30Z",
+    "updated": "2027-01-02T13:58:45Z",
     "update_frequency": "daily"
   },
   "headlines": [
     {
       "id": "1",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "\u2018You\u2019d think I\u2019m some kind of monster\u2019: Green party\u2019s Mothin Ali on being a rightwing target",
-      "date": "1 Jan 2027",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+      "date": "2 Jan 2027",
       "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2027/jan/01/green-party-mothin-ali-rightwing-target"
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
     },
     {
       "id": "2",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "date": "2 Jan 2027",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "3",
+      "tag": "Politics",
+      "tag_class": "tc-c",
+      "headline": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "date": "2 Jan 2027",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "4",
+      "tag": "Leadership",
+      "tag_class": "ldr",
+      "headline": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here\u2019s how | David Lammy",
+      "date": "2 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary"
+    },
+    {
+      "id": "5",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Nigel Farage marries long-term partner Laure Ferrari",
+      "date": "1 Jan 2027",
+      "source": "BBC Politics",
+      "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Reform UK rapidly increases online ads and goes on hiring spree after \u00a372m donation",
+      "date": "1 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation"
+    },
+    {
+      "id": "7",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "How \u00a372m from crypto billionaires is transforming Reform UK\u2019s gameplan",
+      "date": "1 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan"
+    },
+    {
+      "id": "8",
+      "tag": "Reform",
+      "tag_class": "tc-ref",
+      "headline": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+      "date": "1 Jan 2027",
+      "source": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man"
+    },
+    {
+      "id": "9",
       "tag": "Devolution",
       "tag_class": "tc-c",
       "headline": "Nuclear plant could be built in south Wales without UK government signoff",
@@ -23,76 +86,13 @@
       "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff"
     },
     {
-      "id": "3",
+      "id": "10",
       "tag": "Politics",
       "tag_class": "tc-c",
       "headline": "Number of migrants arriving in UK after crossing Channel lowest in six years",
       "date": "1 Jan 2027",
       "source": "Sky News Politics",
       "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070"
-    },
-    {
-      "id": "4",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-      "date": "1 Jan 2027",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
-    },
-    {
-      "id": "5",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Britain\u2019s pubs and churches could thrum with life again \u2013 if only the government let them | Simon Jenkins",
-      "date": "1 Jan 2027",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities"
-    },
-    {
-      "id": "6",
-      "tag": "Economy",
-      "tag_class": "tc-e",
-      "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-      "date": "1 Jan 2027",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
-    },
-    {
-      "id": "7",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-      "date": "1 Jan 2027",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
-    },
-    {
-      "id": "8",
-      "tag": "Leadership",
-      "tag_class": "ldr",
-      "headline": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-      "date": "31 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message"
-    },
-    {
-      "id": "9",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
-      "date": "31 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old"
-    },
-    {
-      "id": "10",
-      "tag": "Politics",
-      "tag_class": "tc-c",
-      "headline": "Mahmood \u2018putting officers\u2019 lives at risk\u2019 by lending credibility to two-tier policing claims",
-      "date": "31 Dec 2026",
-      "source": "The Guardian Politics",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims"
     }
   ]
 }
